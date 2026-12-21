@@ -1,0 +1,34 @@
+.layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.site_header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.site_header_page_name {
+    font-size: 14pt;
+    font-weight: 500;
+    padding: 4pt 4pt 2pt 4pt;
+    align-self: anchor-center;
+}
+
+.site_main {
+    flex: 1;
+    width: 100%;
+    margin: 0 auto;
+    padding: 8pt;
+}
+
+.page h1 {
+    font-size: 20pt;
+}
+
+.site_footer {
+    display: flex;
+    flex-direction: column;
+}
