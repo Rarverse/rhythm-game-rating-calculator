@@ -7,7 +7,7 @@ function App() {
 
     return (
         <Routes>
-            <Route element={<Layout pageTitle={"Title"} />}>
+            <Route element={<Layout />}>
                 <Route index element={<Home />} />
                 <Route path="*" element={<Home />} />
             </Route>
