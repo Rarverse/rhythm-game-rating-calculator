@@ -1,7 +1,8 @@
 import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout'
-import Home from "./pages/Home.tsx"
 import './App.css'
+import Home from "./pages/Home.tsx"
+import NotFound from "./pages/notfound.tsx";
 
 function App() {
 
@@ -9,7 +10,7 @@ function App() {
         <Routes>
             <Route element={<Layout />}>
                 <Route index element={<Home />} />
-                <Route path="*" element={<Home />} />
+                <Route path="*" element={<NotFound />} />
             </Route>
         </Routes>
     )
