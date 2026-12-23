@@ -11,18 +11,17 @@
 }
 
 .site_header_page_name {
-    font-size: 14pt;
+    font-size: 16px;
     font-weight: 500;
-    padding: 4pt 4pt 2pt 4pt;
+    padding: 4px 4px 2px 4px;
     align-self: anchor-center;
 }
 
 .site_main {
     flex: 1;
-    width: 100%;
     max-width: 1600px;
     margin: 0 auto;
-    padding: 8pt;
+    padding: 8px;
 }
 
 p {
@@ -34,7 +33,7 @@ p {
 .page {
     h1 {
         font-weight: 600;
-        font-size: 32pt;
+        font-size: 32px;
     }
 }
 
