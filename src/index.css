@@ -1,0 +1,44 @@
+:root {
+    --primary-text-color: #111111;
+    --secondary-text-color: #686868;
+    --bg-color: #e8e8e8;
+    --card-bg-color: #ffffff;
+    --accent-color: #038387;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary-text-color: #f0f0f0;
+        --secondary-text-color: #909090;
+        --bg-color: #000000;
+        --card-bg-color: #181818;
+        --accent-color: #74afb4;
+    }
+}
+
+@font-face {
+    font-family: "Saira";
+    src: url("./assets/fonts/saira.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Saira";
+    src: url("./assets/fonts/saira-italic.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+html {
+    margin: 0px;
+    font-family: "Saira", system-ui, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--primary-text-color);
+}
+
+.secondary {
+    color: var(--secondary-text-color);
+}
