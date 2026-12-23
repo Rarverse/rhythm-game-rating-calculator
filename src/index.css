@@ -42,3 +42,7 @@ html {
 .secondary {
     color: var(--secondary-text-color);
 }
+
+.accent {
+    color: var(--accent-color);
+}
