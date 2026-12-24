@@ -1,6 +1,5 @@
 const pageNames: Record<string, string> = {
-    "/": "Home",
-
+    "/phigros": "Phigros",
 }
 
 function getPageName(pageName: string): string {
@@ -9,7 +8,17 @@ function getPageName(pageName: string): string {
             return pageNames[i];
         }
     }
+    if (pageName === "/") {
+        return "Home";
+    }
+    if (pageName === "/about") {
+        return "About";
+    }
     return "";
 }
 
-export default getPageName
+function getPageList(): Record<string, string> {
+    return pageNames;
+}
+
+export {getPageName, getPageList};
