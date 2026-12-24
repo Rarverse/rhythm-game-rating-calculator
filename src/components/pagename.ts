@@ -1,23 +1,23 @@
-const pageNames: Record<string, string> = {
-    "/phigros": "Phigros",
-}
+const pageNames: Record<string, string>[] = [
+    {pageUrl: "/phigros", pageName: "Phigros", description: "Ranking score"},
+]
 
-function getPageName(pageName: string): string {
-    for (let i of Object.keys(pageNames)) {
-        if (i === pageName) {
-            return pageNames[i];
+function getPageName(pageUrl: string): string {
+    for (let i = 0; i < pageNames.length; i++){
+        if (pageNames[i].pageUrl === pageUrl){
+            return pageNames[i].pageName
         }
     }
-    if (pageName === "/") {
+    if (pageUrl === "/") {
         return "Home";
     }
-    if (pageName === "/about") {
+    if (pageUrl === "/about") {
         return "About";
     }
     return "";
 }
 
-function getPageList(): Record<string, string> {
+function getPageList(): Record<string, string>[] {
     return pageNames;
 }
 
