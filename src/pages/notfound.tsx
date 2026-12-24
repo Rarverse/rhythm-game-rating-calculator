@@ -1,7 +1,19 @@
 export default function NotFound () {
     return (
-        <>
-            <h1>Oops! The page you are looking for does not exist.</h1>
-        </>
+        <section className="page">
+            <div className="page_intro">
+                <h1>Page Not Found</h1>
+
+                <img src="/src/assets/images/vodyanitsa-ugh.webp" alt="Page not found" width="200" height="200"/>
+
+                <div style={{height: "16px"}} />
+
+                <p>The page you are looking for does not exist.</p>
+
+                <div style={{height: "32px"}} />
+
+                <a href="/" className="primary_button_link">Back To Home</a>
+            </div>
+        </section>
     )
 }

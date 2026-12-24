@@ -2,8 +2,9 @@
     --primary-text-color: #111111;
     --secondary-text-color: #686868;
     --bg-color: #e8e8e8;
-    --card-bg-color: #ffffff;
+    --secondary-bg-color: #ffffff;
     --accent-color: #038387;
+    --accent-bg-color: #74afb4;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -11,8 +12,9 @@
         --primary-text-color: #f0f0f0;
         --secondary-text-color: #909090;
         --bg-color: #000000;
-        --card-bg-color: #181818;
+        --secondary-bg-color: #181818;
         --accent-color: #74afb4;
+        --accent-bg-color: #038387;
     }
 }
 
@@ -33,10 +35,28 @@
 }
 
 html {
-    margin: 0px;
+    margin: 0;
+    padding: 0;
     font-family: "Saira", system-ui, sans-serif;
     background-color: var(--bg-color);
     color: var(--primary-text-color);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: var(--accent-color);
+    background-color: transparent;
+}
+
+.primary_button_link {
+    background-color: var(--accent-bg-color);
+    color: var(--primary-text-color);
+    padding: 4px 12px;
 }
 
 .secondary {
