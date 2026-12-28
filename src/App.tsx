@@ -3,6 +3,7 @@ import Layout from './components/Layout'
 import './App.css'
 import Home from "./pages/Home.tsx"
 import NotFound from "./pages/notfound.tsx";
+import Phigros from "./pages/phigros.tsx";
 
 function App() {
 
@@ -10,6 +11,7 @@ function App() {
         <Routes>
             <Route element={<Layout />}>
                 <Route index element={<Home />} />
+                <Route path="/phigros" element={<Phigros />} />
                 <Route path="*" element={<NotFound />} />
             </Route>
         </Routes>
