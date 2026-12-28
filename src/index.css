@@ -1,6 +1,7 @@
 :root {
     --primary-text-color: #111111;
     --secondary-text-color: #686868;
+    --tertiary-text-color: #b0b0b0;
     --bg-color: #e8e8e8;
     --secondary-bg-color: #ffffff;
     --accent-color: #038387;
@@ -10,7 +11,8 @@
 @media (prefers-color-scheme: dark) {
     :root {
         --primary-text-color: #f0f0f0;
-        --secondary-text-color: #909090;
+        --secondary-text-color: #989898;
+        --tertiary-text-color: #585858;
         --bg-color: #000000;
         --secondary-bg-color: #181818;
         --accent-color: #74afb4;
@@ -53,6 +55,26 @@ a {
     background-color: transparent;
 }
 
+input {
+    border-color: var(--tertiary-text-color);
+    border-style: solid;
+    border-width: 2px;
+    background-color: var(--secondary-bg-color);
+    color: var(--primary-text-color);
+    font-family: "Saira", system-ui, sans-serif;
+    font-size: 16px;
+    margin: 4px;
+}
+
+input:focus {
+    border-color: var(--accent-color);
+    outline: none;
+}
+
+label {
+    color: var(--secondary-text-color);
+}
+
 .primary_button_link {
     background-color: var(--accent-bg-color);
     color: var(--primary-text-color);
@@ -65,4 +87,12 @@ a {
 
 .accent {
     color: var(--accent-color);
+}
+
+.compact_card {
+    background-color: var(--secondary-bg-color);
+}
+
+.cozy_card {
+    background-color: var(--secondary-bg-color);
 }
