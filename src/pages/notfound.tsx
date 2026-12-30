@@ -1,3 +1,5 @@
+import {NavLink} from "react-router-dom"
+
 export default function NotFound () {
     return (
         <section className="page">
@@ -12,7 +14,7 @@ export default function NotFound () {
 
                 <div style={{height: "32px"}} />
 
-                <a href="/" className="primary_button_link">Back To Home</a>
+                <NavLink to="/" className="primary_button_link">Back To Home</NavLink>
             </div>
         </section>
     )

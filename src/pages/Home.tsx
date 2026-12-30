@@ -1,4 +1,5 @@
 import {getPageList} from "../components/pagename.ts"
+import {NavLink} from "react-router-dom"
 
 export default function Home() {
     const pageList: Record<string, string>[] = getPageList();
@@ -16,11 +17,11 @@ export default function Home() {
             <div className="compact_card_container">
                 {
                     pageList.map((page) => (
-                        <a className="compact_card" href={page.pageUrl}>
+                        <NavLink className="compact_card" to={page.pageUrl}>
                             <p className="compact_card_title">{page.pageName}</p>
 
                             <p className="secondary">{page.description}</p>
-                        </a>
+                        </NavLink>
                     ))
                 }
             </div>

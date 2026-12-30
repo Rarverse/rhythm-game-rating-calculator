@@ -1,6 +1,6 @@
 import "./Layout.css"
 // import type {ReactNode} from "react";
-import {Outlet, useLocation} from "react-router-dom"
+import {NavLink, Outlet, useLocation} from "react-router-dom"
 import MenuOutlined from "@mui/icons-material/MenuOutlined"
 import {getPageName} from "./pagename.ts";
 
@@ -21,7 +21,7 @@ function Layout() {
 
             <footer className="site_footer">
                 <a href="https://github.com/RichardFu715/rhythm-game-rating-calculator" target="_blank" className="site_footer_link">GitHub</a>
-                <a href="/" className="site_footer_link">About</a>
+                <NavLink to="/about" className="site_footer_link">About</NavLink>
             </footer>
         </div>
     )
