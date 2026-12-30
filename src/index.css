@@ -3,9 +3,12 @@
     --secondary-text-color: #686868;
     --tertiary-text-color: #b0b0b0;
     --bg-color: #e8e8e8;
-    --secondary-bg-color: #ffffff;
+    --secondary-bg-color: #f4f4f4;
+    --tertiary-bg-color: #ffffff;
+    --hover-bg-color: #e0e0e0;
+    --hover-translucent-bg-color: #b0b0b03f;
     --accent-color: #038387;
-    --accent-bg-color: #74afb4;
+    --accent-bg-color: #8ecacf;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -15,7 +18,10 @@
         --tertiary-text-color: #585858;
         --bg-color: #000000;
         --secondary-bg-color: #181818;
-        --accent-color: #74afb4;
+        --tertiary-bg-color: #202020;
+        --hover-bg-color: #202020;
+        --hover-translucent-bg-color: #6060603f;
+        --accent-color: #8ecacf;
         --accent-bg-color: #038387;
     }
 }
@@ -98,10 +104,15 @@ hr {
 
 .compact_card {
     background-color: var(--secondary-bg-color);
+    transition: background-color 100ms;
 }
 
 .cozy_card {
     background-color: var(--secondary-bg-color);
+}
+
+.compact_card:hover {
+    background-color: var(--hover-bg-color);
 }
 
 .site_side_menu_bg {
@@ -110,4 +121,19 @@ hr {
 
 .site_side_menu_item {
     color: var(--primary-text-color);
+    background-color: transparent;
+    transition: background-color 100ms;
+}
+
+.site_header_menu_icon {
+    background-color: transparent;
+    transition: background-color 100ms;
+}
+
+.site_side_menu_item:hover {
+    background-color: var(--hover-translucent-bg-color);
+}
+
+.site_header_menu_icon:hover {
+    background-color: var(--hover-translucent-bg-color);
 }

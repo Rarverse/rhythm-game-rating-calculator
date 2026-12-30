@@ -6,7 +6,7 @@
 }
 
 .site_header {
-    height: 32px;
+    height: 48px;
     padding: 8px;
     display: flex;
     flex-direction: row;
@@ -16,18 +16,17 @@
 .site_header_menu_icon {
     border: none;
     background: none;
-    padding: 4px;
+    padding: 8px;
     margin: 0;
     display: inline-flex;
     cursor: pointer;
     color: inherit;
-    border-radius: 50%;
 }
 
 .site_header_page_name {
     font-size: 18px;
     font-weight: 500;
-    padding: 4px;
+    padding: 4px 8px;
     align-self: anchor-center;
 }
 
@@ -45,7 +44,7 @@
     z-index: 100;
     visibility: hidden;
     opacity: 0;
-    transition: visibility 0.25s, opacity 0.25s;
+    transition: visibility 250ms, opacity 250ms;
 }
 
 .site_side_menu_show {
@@ -58,7 +57,7 @@
     flex-direction: column;
     width: 100%;
     height: 100%;
-    padding: 12px;
+    padding: 12px 8px;
 }
 
 .site_side_menu_item {
@@ -86,7 +85,7 @@
     opacity: 0;
     visibility: hidden;
 
-    transition: visibility 0.25s, opacity 0.25s;
+    transition: visibility 250ms, opacity 250ms;
 }
 
 .site_side_menu_bg_show {
@@ -97,9 +96,9 @@
 
 .site_main {
     flex: 1;
-    width: min(calc(100% - 16px), 1600px, max(600px, 90%));
+    width: min(calc(100% - 32px), 1600px, max(600px, 90%));
     margin: 0 auto;
-    padding: 8px;
+    padding: 16px;
 }
 
 p {
