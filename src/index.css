@@ -75,6 +75,13 @@ label {
     color: var(--secondary-text-color);
 }
 
+hr {
+    width: 100%;
+    height: 1px;
+    background-color: var(--tertiary-text-color);
+    border-style: none;
+}
+
 .primary_button_link {
     background-color: var(--accent-bg-color);
     color: var(--primary-text-color);
@@ -95,4 +102,12 @@ label {
 
 .cozy_card {
     background-color: var(--secondary-bg-color);
+}
+
+.site_side_menu_bg {
+    background-color: color-mix(var(--secondary-bg-color) 50%, transparent);
+}
+
+.site_side_menu_item {
+    color: var(--primary-text-color);
 }
