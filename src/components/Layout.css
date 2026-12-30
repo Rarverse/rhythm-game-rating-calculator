@@ -27,7 +27,7 @@
 .site_header_page_name {
     font-size: 18px;
     font-weight: 500;
-    padding: 4px 4px 2px 4px;
+    padding: 4px;
     align-self: anchor-center;
 }
 
@@ -73,7 +73,7 @@
 }
 
 .site_side_menu_item_text {
-    padding: 4px 4px 2px 4px;
+    padding: 4px;
     align-self: anchor-center;
     font-size: 18px;
 }

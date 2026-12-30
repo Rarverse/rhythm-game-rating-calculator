@@ -104,7 +104,7 @@ function Layout() {
                         className="site_side_menu_item"
                     >
                         <CodeOutlined className="site_side_menu_item_icon" />
-                        <text className="site_side_menu_item_text">Github</text>
+                        <text className="site_side_menu_item_text">GitHub</text>
                     </a>
                     <hr />
                     {
