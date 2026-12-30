@@ -1,7 +1,8 @@
 import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout'
 import './App.css'
-import Home from "./pages/Home.tsx"
+import Home from "./pages/home.tsx"
+import About from "./pages/about.tsx"
 import NotFound from "./pages/notfound.tsx";
 import Phigros from "./pages/phigros.tsx";
 
@@ -11,6 +12,7 @@ function App() {
         <Routes>
             <Route element={<Layout />}>
                 <Route index element={<Home />} />
+                <Route path="/about" element={<About />} />
                 <Route path="/phigros" element={<Phigros />} />
                 <Route path="*" element={<NotFound />} />
             </Route>

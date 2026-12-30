@@ -99,6 +99,8 @@
     width: min(calc(100% - 32px), 1600px, max(600px, 90%));
     margin: 0 auto;
     padding: 16px;
+    display: flex;
+    flex-direction: column;
 }
 
 p {
@@ -114,12 +116,24 @@ p {
     }
 }
 
+.article_page {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 800px;
+    align-self: center;
+}
+
 .page_intro {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     margin: 0;
+
+    h1 {
+        text-align: center;
+    }
 }
 
 .compact_card_container {
