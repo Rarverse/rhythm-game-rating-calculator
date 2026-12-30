@@ -80,7 +80,7 @@ function Layout() {
                 aria-label="Main menu"
             >
                 <div className="site_side_menu_container">
-                    <CloseOutlined onClick={closeMenu} />
+                    <CloseOutlined onClick={closeMenu} className="site_header_menu_icon" />
                     <hr />
                     <NavLink
                         to="/"
@@ -112,6 +112,7 @@ function Layout() {
                             <NavLink
                                 to={page.pageUrl}
                                 className="site_side_menu_item"
+                                onClick={() => {checkSamePage(page.pageUrl)}}
                             >
                                 <PhoneAndroidOutlined className="site_side_menu_item_icon" />
                                 <text className="site_side_menu_item_text">{page.pageName}</text>
