@@ -1,5 +1,5 @@
 const pageNames: Record<string, string>[] = [
-    {pageUrl: "/phigros", pageName: "Phigros", description: "Ranking score"},
+    {pageUrl: "/phigros", pageName: "Phigros", description: "Ranking score", platform: "mobile"},
 ]
 
 function getPageName(pageUrl: string): string {
@@ -17,8 +17,22 @@ function getPageName(pageUrl: string): string {
     return "";
 }
 
-function getPageList(): Record<string, string>[] {
-    return pageNames;
+function getPageList(platform: string = ""): Record<string, string>[] {
+    if (platform === "") {
+        return pageNames;
+    }
+    let pageList: Record<string, string>[] = [];
+    for (let i=0; i<pageNames.length; i++){
+        if (pageNames[i].platform === platform) {
+            pageList.push(pageNames[i]);
+        }
+    }
+    return pageList;
 }
 
-export {getPageName, getPageList};
+function getPageCount(platform: string = ""): number {
+    let pageList: Record<string, string>[] = getPageList(platform);
+    return pageList.length;
+}
+
+export {getPageName, getPageList, getPageCount};
