@@ -1,4 +1,5 @@
 import {getPageCount} from "../components/pagename.ts";
+import vodyanitsaHeart from "../assets/images/vodyanitsa-heart.webp"
 
 export default function About() {
     const totalGameCount = getPageCount();
@@ -41,7 +42,7 @@ export default function About() {
                 >GitHub repository</a>.
             </p>
 
-            <img src="/src/assets/images/vodyanitsa-heart.webp" alt="heart" width="170px" height="170px" />
+            <img src={vodyanitsaHeart} alt="heart" width="170px" height="170px" />
         </section>
     )
 }

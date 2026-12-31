@@ -1,4 +1,5 @@
 import {NavLink} from "react-router-dom"
+import vodyanitsaUgh from "../assets/images/vodyanitsa-ugh.webp"
 
 export default function NotFound () {
     return (
@@ -6,7 +7,7 @@ export default function NotFound () {
             <div className="page_intro">
                 <h1>Page Not Found</h1>
 
-                <img src="/src/assets/images/vodyanitsa-ugh.webp" alt="Page not found" width="170" height="170"/>
+                <img src={vodyanitsaUgh} alt="Page not found" width="170" height="170"/>
 
                 <div style={{height: "16px"}} />
 
