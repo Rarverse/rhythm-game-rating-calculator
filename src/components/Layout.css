@@ -129,6 +129,11 @@ p {
         margin-bottom: 16px;
         word-spacing: 10%;
     }
+
+    ul {
+        line-height: 1.875;
+        word-spacing: 10%;
+    }
 }
 
 .page_intro {

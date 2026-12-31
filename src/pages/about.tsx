@@ -24,16 +24,16 @@ export default function About() {
                 games involved.
             </p>
 
-            <p>
+            <p style={{"marginBottom": "0"}}>
                 Up till now, this website supports a total
                 of <b> {totalGameCount} </b> rhythm {totalGameCount === 1 ? "game" : "games"}, including:
-
-                <ul>
-                    <li><b>{mobileGameCount}</b> mobile {mobileGameCount === 1 ? "game" : "games"},</li>
-                    <li><b>{pcGameCount}</b> PC {pcGameCount === 1 ? "game" : "games"}, and</li>
-                    <li><b>{arcadeGameCount}</b> arcade {arcadeGameCount === 1 ? "game": "games"}.</li>
-                </ul>
             </p>
+
+            <ul>
+                <li><b>{mobileGameCount}</b> mobile {mobileGameCount === 1 ? "game" : "games"},</li>
+                <li><b>{pcGameCount}</b> PC {pcGameCount === 1 ? "game" : "games"}, and</li>
+                <li><b>{arcadeGameCount}</b> arcade {arcadeGameCount === 1 ? "game": "games"}.</li>
+            </ul>
 
             <p>
                 If you like this website, please consider giving a star to my <a
