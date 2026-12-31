@@ -125,6 +125,11 @@ hr {
     transition: background-color 100ms;
 }
 
+.site_header {
+    background-color: color-mix(var(--bg-color) 50%, transparent);
+    backdrop-filter: blur(8px);
+}
+
 .site_header_menu_icon {
     background-color: transparent;
     transition: background-color 100ms;
