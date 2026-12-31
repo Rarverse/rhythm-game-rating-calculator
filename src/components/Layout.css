@@ -122,6 +122,13 @@ p {
     width: 100%;
     max-width: 800px;
     align-self: center;
+
+    p {
+        line-height: 1.875;
+        margin-top: 0;
+        margin-bottom: 16px;
+        word-spacing: 10%;
+    }
 }
 
 .page_intro {
