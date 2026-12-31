@@ -17,7 +17,7 @@ function Layout() {
     const pageList = getPageList();
 
     const [menuOpen, setMenuOpen] = useState<boolean>(false);
-    const [samePage, setSamePage] = useState<boolean>(true);
+    const [samePage, setSamePage] = useState<boolean>(false);
     const closeMenu = () => {setMenuOpen(false);}
 
     const checkSamePage = (destPathName: string) => {
