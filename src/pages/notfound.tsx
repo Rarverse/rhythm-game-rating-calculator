@@ -6,13 +6,13 @@ export default function NotFound () {
             <div className="page_intro">
                 <h1>Page Not Found</h1>
 
-                <img src="/src/assets/images/vodyanitsa-ugh.webp" alt="Page not found" width="200" height="200"/>
+                <img src="/src/assets/images/vodyanitsa-ugh.webp" alt="Page not found" width="170" height="170"/>
 
                 <div style={{height: "16px"}} />
 
                 <p>The page you are looking for does not exist.</p>
 
-                <div style={{height: "32px"}} />
+                <div style={{height: "48px"}} />
 
                 <NavLink to="/" className="primary_button_link">Back To Home</NavLink>
             </div>
