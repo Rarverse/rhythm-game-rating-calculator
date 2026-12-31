@@ -17,17 +17,17 @@ export default function Phigros () {
     const [lastValidStr, setLastValidStr] = useState(
         {internalLevel: "15.0", accuracy: "100.00"}
     );
-    const handleInternalLevel = (e) => {
+    const handleInternalLevel = (e: { target: { value: any; }; }) => {
         setTrackDataStr({...trackDataStr, internalLevel: e.target.value})
     };
-    const handleAccuracy = (e) => {
+    const handleAccuracy = (e: { target: { value: any; }; }) => {
         setTrackDataStr({...trackDataStr, accuracy: e.target.value});
     };
     const [trackResult, setTrackResult] = useState(
         {RKS: 15.0}
     )
 
-    const validateInternalLevel = (e) => {
+    const validateInternalLevel = (e: {target: {value: string;};}) => {
         let inputStr: string = e.target.value;
         let inputNum: number = Number.parseFloat(inputStr);
         const lowerBound = 0.0;
@@ -49,7 +49,7 @@ export default function Phigros () {
         setTrackResult({...trackResult, RKS: RKSResult});
     }
 
-    const validateAccuracy = (e) => {
+    const validateAccuracy = (e: { target: { value: string; }; }) => {
         let inputStr: string = e.target.value;
         let inputNum: number = Number.parseFloat(inputStr);
         const lowerBound = 0.0;
