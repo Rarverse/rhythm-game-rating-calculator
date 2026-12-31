@@ -41,6 +41,7 @@ export default function Phigros () {
             setTrackDataNum({...trackDataNum, internalLevel: inputNum});
             setLastValidStr({...lastValidStr, internalLevel: inputStr});
         } else {
+            inputNum = trackDataNum.internalLevel;
             setTrackDataStr({...trackDataStr, internalLevel: lastValidStr.internalLevel});
         }
 
@@ -62,6 +63,7 @@ export default function Phigros () {
             setTrackDataNum({...trackDataNum, accuracy: inputNum});
             setLastValidStr({...lastValidStr, accuracy: inputStr});
         } else {
+            inputNum = trackDataNum.accuracy;
             setTrackDataStr({...trackDataStr, accuracy: lastValidStr.accuracy});
         }
 
